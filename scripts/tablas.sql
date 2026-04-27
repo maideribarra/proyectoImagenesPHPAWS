@@ -1,0 +1,8 @@
+
+CREATE DATABASE pruebaimagenes;
+USE pruebaimagenes;
+CREATE TABLE imagenes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    url VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,1 @@
+lanzar composer require aws/aws-sdk-php en docker.

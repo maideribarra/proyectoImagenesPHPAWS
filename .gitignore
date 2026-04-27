@@ -1,0 +1,4 @@
+.env
+src/composer.json
+src/composer.lock
+src/vendor/
